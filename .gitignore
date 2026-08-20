@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated articles
+/downloads/
+/obsi_to_git.md
